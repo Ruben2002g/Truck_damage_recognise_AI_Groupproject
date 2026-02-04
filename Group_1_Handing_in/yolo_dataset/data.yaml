@@ -1,0 +1,7 @@
+train: /home/jovyan/tvmgroup01/yolo_dataset/train.txt
+val: /home/jovyan/tvmgroup01/yolo_dataset/val.txt
+nc: 3
+names:
+- scratch
+- dent
+- no_damage
